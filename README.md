@@ -5,6 +5,14 @@
 # 👋 Hi there, I'm Naman Shetty!
 > **“I build what I wish existed.”**
 
+<p align="center">
+  <a href="https://namanshetty25.github.io"><img src="https://img.shields.io/badge/-Portfolio-333333?style=flat&logo=google-chrome" alt="Portfolio"></a>
+  <a href="https://github.com/namanshetty25"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/naman-v-shetty"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin" alt="LinkedIn"></a>
+  <a href="https://x.com/namanshetty2510"><img src="https://img.shields.io/badge/-X-000000?style=flat&logo=x" alt="X"></a>
+</p>
+
+
 🚀 **About Me**  
 I’m a curious learner driven by innovation and real-world impact. I enjoy building AI-based tools, exploring quantum computing, and creating interactive tech projects. I focus on turning ideas into practical solutions rather than just writing code.
 
@@ -93,9 +101,7 @@ I’m currently a **3rd Year B.Tech student** pursuing **Electrical Engineering 
 
 📊 **GitHub Stats**
 
-![Naman's GitHub stats](https://github-readme-stats.vercel.app/api?username=namanshetty25&show_icons=true&theme=radical&title_color=ff79c6&icon_color=50fa7b&text_color=f8f8f2&bg_color=0d1117)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=namanshetty25&layout=compact&theme=radical&title_color=ff79c6&text_color=f8f8f2&bg_color=0d1117)
+![Naman's GitHub stats](https://github-readme-stats.shion.dev/api?username=namanshetty25&show_icons=true&theme=radical&title_color=ff79c6&icon_color=50fa7b&text_color=f8f8f2&bg_color=0d1117)
 
 👀 **Profile Views:**
 
