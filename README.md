@@ -14,9 +14,11 @@
 
 
 🚀 **About Me**  
-I’m a curious learner driven by innovation and real-world impact. I enjoy building AI-based tools, exploring quantum computing, and creating interactive tech projects. I focus on turning ideas into practical solutions rather than just writing code.
+I’m **Naman Shetty**, a B.Tech student in **Electrical Engineering at IIT Indore** with a strong interest in Artificial Intelligence, Quantum Computing, Cybersecurity, and Electronic Design Automation.
 
-I’m currently a **3rd Year B.Tech student** pursuing **Electrical Engineering at IIT Indore** with a strong interest in AI/ML, Quantum Computing, and Cybersecurity. I'm actively learning, experimenting, and building products to bridge academic research and real-world applications.
+I enjoy building practical systems that bring together machine learning, software engineering, and electrical engineering. My work spans generative AI, multi-agent systems, computer vision, cryptographic risk analysis, and interactive engineering tools.
+
+I’m particularly interested in translating emerging research into scalable applications and exploring how AI can solve complex real-world problems.
 
 ---
 
